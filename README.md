@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Sridhar Reddy
 
-<!--
-**sridharreddy-codes/sridharreddy-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior FP&A analyst learning to turn finance questions into SQL queries, and the answers into clear dashboards.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Learning SQL through daily practice projects framed as real FP&A decisions: variance explanations, forecast sanity checks and reporting.
+- Building small portfolio projects on fictional, synthetic data. No employer data is used in anything here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+**StreamBox Device and Ad KPI Dashboard**
+Six SQL queries (MySQL) feed a one-page KPI dashboard: ad revenue by format, top advertisers, viewing health and device mix.
+- [Live dashboard](https://sridharreddy-codes.github.io/Streambox-dashboard/)
+- [Code and write-up](https://github.com/sridharreddy-codes/Streambox-dashboard)
+
+## Planned next
+- SaaS metrics on a fictional company: MRR, churn and net revenue retention.
+- Revenue, depreciation and amortization schedules, and waterfall (bridge) tables.
+
+## Connect
+- LinkedIn: add your profile link here
