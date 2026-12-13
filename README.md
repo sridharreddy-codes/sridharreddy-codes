@@ -17,4 +17,4 @@ Six SQL queries (MySQL) feed a one-page KPI dashboard: ad revenue by format, top
 - Revenue, depreciation and amortization schedules, and waterfall (bridge) tables.
 
 ## Connect
-- LinkedIn: add your profile link here
+- LinkedIn: [add your profile link here](https://www.linkedin.com/in/sridhar-kirubanandan/)
